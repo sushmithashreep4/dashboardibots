@@ -1,0 +1,179 @@
+/* ─── LAYOUT ─── */
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  background: #f5f7fb;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* ─── SIDEBAR ─── */
+.sidebar {
+  width: 260px;
+  min-width: 260px;
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px;
+}
+
+/* ─── BRAND BLOCK ─── */
+.brand-block {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.brand-logo {
+  background: linear-gradient(135deg, #0b1d3d, #163470);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 10px;
+  letter-spacing: 0.5px;
+}
+
+/* ─── WELCOME TEXT ─── */
+.welcome-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 20px;
+  padding-left: 4px;
+}
+
+/* ─── MENU ─── */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+/* ─── MENU BUTTON ─── */
+.menu-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  color: #374151;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'DM Sans', sans-serif;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  width: 100%;
+}
+
+.menu-btn:hover {
+  background: #e6ecf8;
+  color: #0b1d3d;
+}
+
+.menu-btn:hover .menu-icon {
+  color: #0b1d3d;
+}
+
+.menu-btn.active {
+  background: #e6ecf8;
+  color: #0b1d3d;
+  font-weight: 600;
+}
+
+.menu-btn.active .menu-icon {
+  color: #0b1d3d;
+}
+
+/* ─── ICON ─── */
+.menu-icon {
+  color: #9ca3af;
+  flex-shrink: 0;
+  transition: color 0.18s ease;
+}
+
+/* ─── LOGOUT ─── */
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  color: #ef4444;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  transition: background 0.18s ease;
+  width: 100%;
+}
+
+.logout-btn:hover {
+  background: #fff1f1;
+}
+
+/* ─── MAIN CONTENT ─── */
+/* No padding — each page component handles its own layout */
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+  background: #f5f7fb;
+}
+/* ── Add these rules to your existing Dashboard.css ── */
+
+/* Sub-menu container */
+.menu-sub {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 4px 0 4px 12px;
+  border-left: 2px solid rgba(47, 111, 255, 0.2);
+  margin-left: 18px;
+  margin-bottom: 4px;
+}
+
+/* Sub-menu button */
+.menu-sub-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 8px 12px;
+  border: none;
+  background: transparent;
+  border-radius: 8px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #94a3b8;
+  cursor: pointer;
+  text-align: left;
+  font-family: 'Nunito', 'Segoe UI', sans-serif;
+  transition: background 0.15s, color 0.15s;
+}
+
+.menu-sub-btn:hover {
+  background: rgba(47, 111, 255, 0.08);
+  color: #2f6fff;
+}
+
+.menu-sub-btn.active {
+  background: rgba(47, 111, 255, 0.12);
+  color: #2f6fff;
+}
+
+/* Dot indicator for sub-items */
+.menu-sub-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+  opacity: 0.7;
+}
